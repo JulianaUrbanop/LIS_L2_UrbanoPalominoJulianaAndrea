@@ -1,0 +1,85 @@
+/* ===== ESTILOS GENERALES ===== */
+body {
+    font-family: Arial;
+    background-color: #F7E8D9;
+}
+
+/* ===== ENCABEZADO ===== */
+#encabezado {
+    display: flex;
+    align-items: center;
+    padding: 15px 20px;
+    background-color: #d29fb7;
+}
+
+
+#logo img {
+    width: 60px;
+    height: auto;
+}
+
+
+#titulo {
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    color: #6A5ACD;
+}
+
+/* ===== CONTENEDOR GRID ===== */
+.contenedor {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* ===== TARJETAS ===== */
+.tarjeta {
+    border: 2px solid #444444;
+    border-radius: 20px;
+    padding: 15px;
+    text-align: center;
+}
+
+/* ===== COLORES ===== */
+.rosa {
+    background-color: #C86A88;
+}
+
+.verde {
+    background-color: #CFE8A9;
+}
+
+.azul {
+    background-color: #AFC4E8;
+}
+
+/* ===== BOTONES ===== */
+button {
+    background-color: #1E90FF;
+    color: #FFFFFF;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+}
+/* ===== FOOTER ===== */
+#descripcion {
+    background-color: #F3E1CF;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+.acciones {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.foto-doctor {
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    border-radius: 50%;
+}
